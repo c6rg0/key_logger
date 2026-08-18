@@ -1,8 +1,10 @@
 BIN := key-logger 
 BUILD_DIR := ./build
-SRC_DIRS := ./src
+SRC_DIRS := ./client
 
-SRCS := $(shell find $(SRC_DIRS) -name '*.c')
+SRCS := $(wildcard client/*.c)
+SRCS := $(filter-out client/inspo_key_logger.c, $(SRCS))
+
 OBJS := $(SRCS:%=$(BUILD_DIR)/%.o)
 DEPS := $(OBJS:.o=.d)
 

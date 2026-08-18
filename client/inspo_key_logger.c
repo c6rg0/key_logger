@@ -2,13 +2,13 @@
  * BY-SA 4.0) License holder: jtyrrell Date: 07-13-2012, 07:54 AM Original
  * source:
  * https://www.linuxquestions.org/questions/linux-general-1/reading-and-writing-to-the-linux-keyboard-buffer-4175416506/
-*/
+ */
 
 /* Purpose: It writes KEY_(...) to input buffer, it mimicks the press of
  * a key, it then scans the input buffer to retrieve the scan code and writes
  * it to a semi-random file.
  * Requirement: Use root.
-*/
+ */
 
 #include <fcntl.h> // File control options
 #include <linux/input.h>
